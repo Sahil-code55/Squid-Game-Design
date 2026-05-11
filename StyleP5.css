@@ -1,0 +1,191 @@
+*{
+margin: 0;
+padding:0;
+box-sizing: border-box;
+font-family: 'Arial', sans-serif;
+}
+    
+html,
+body {
+width: 100%;
+height: 100%;
+}
+
+:root{
+--primary-color: #e50914;
+--text-color: #fff;
+}
+
+
+.container{
+width: 100%;
+height: 100%;
+background-image: url(./Assets/Squidbg.png);
+background-size: cover;
+background-position: center;
+ 
+}
+/* -----------------Navigation ----------------- */
+nav{
+width: 100%;
+height: 80px;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 50px;
+}
+.logo{
+width: 90px;
+height: 50px;
+
+}
+.logo {
+    background-image: url(./Assets/squidlogo.png);
+    background-size: cover;
+    background-position: center;
+}
+.middle{
+    height: 100%;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.middle h3{
+    color: var(--text-color);
+    font-size: 18px;
+    cursor: pointer;
+   
+}
+.middle  h3:hover{
+    color: #D23C82;
+    text-decoration: underline;
+}
+.menu i:hover {
+    color: #D23C82;
+}
+
+.menu i{
+    font-size: 30px;
+    color: var(--text-color);
+}
+
+/* -----------------Main Content----------------- */ 
+
+.text-section{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    /* background-color:red ; */
+    color :rgb(147, 146, 146);
+    padding:80px 90px;
+}
+
+.text-logo{
+    width: 400px;
+    height: 200px;
+    background-image: url(./Assets/squidlogo.png);
+    background-size: cover;
+    background-position: center;
+   
+}
+
+#yellowStar{
+    position: absolute;
+    background-image: url(./Assets/yellowStar.png);
+    background-size: cover;
+    background-position: center;
+    height: 50px;
+    width: 50px;
+    top: 35%;
+    left: 6%;
+}
+#BlueStar{
+    position: absolute;
+    background-image: url(./Assets/BlueStar.png);
+    background-size: cover;
+    background-position: center;
+    height: 50px;
+    width: 50px;
+    top: 24%;
+    left: 26%;
+}
+.button-section{
+    margin-top: 30px;
+}
+.button-section button{
+    padding: 15px 30px;
+    font-size: 18px;
+    color: white;
+   /* Example Gradient */
+background: linear-gradient(90deg, #FF0F7B 0%, #F89B29 100%);
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+.button-section button:hover{
+    background: linear-gradient(90deg, #F89B29 0%, #FF0F7B 100%);
+}
+#button2{
+    background: transparent;
+    border: 2px solid #D23C82;
+}
+#button2:hover{
+    background: linear-gradient(90deg, #F89B29 0%, #FF0F7B 100%);
+    color: white;
+}
+
+/* ----------------------Model Section ----------------- */
+.model-section{
+    width: 50%;
+    height: 100%;
+    position: relative;
+   
+  
+}
+.model{
+    position: absolute;
+    z-index: 2;
+    bottom: 28%;
+    left: 99%;
+}
+/* ---------------bar-section------------------------ */
+.bar-section{
+    height: 270px;
+    width: 80%;
+      background: linear-gradient(90deg, #291956 0%, #FF0F7B 100%);
+    bottom : 5%;
+    left: 10%;
+    z-index: 5;
+    border-radius: 20px;
+    padding: 20px;
+    position:absolute;
+    display: flex;
+    gap: 20px;
+}
+
+.image1box,
+.image2box,
+.image3box{
+    height: 100%;
+    width: 33%;
+    border-radius: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.image1box{
+    background-image: url("./Assets/3guard.png");
+}
+.image2box{
+    background-image: url("./Assets/4guard.png");
+}
+.image3box{
+    background-image: url("./Assets/gun.png");
+}
